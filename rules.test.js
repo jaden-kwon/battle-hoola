@@ -1,0 +1,1 @@
+const test=require('node:test'),assert=require('node:assert/strict'),r=require('./rules');test('registration and points',()=>{assert(r.valid([6]));assert(!r.valid([5]));assert(r.valid([0,13,26]));assert(r.valid([0,1,2]));assert(!r.valid([11,12,13]));assert.equal(r.score([6,7]),15);assert(r.attach(5,[6]));assert(!r.attach(18,[6]));assert.deepEqual(r.combo([0,1,2,6],2),[0,1,2])});
